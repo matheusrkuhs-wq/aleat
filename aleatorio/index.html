@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    * { font-family: Arial; }                 /* Universal */
+    p { color: blue; }                        /* TAG */
+    .classe { color: red; }                   /* CLASSE */
+    #id { color: green; }                     /* ID */
+    div p { color: purple; }                  /* Descendência */
+  </style>
+</head>
+<body>
+
+  <h2 id="id" style="text-align: center;">Explicação de CSS</h2>
+
+  <p style="background-color: lightgray;">
+    CSS inline é quando usamos o atributo <b>style</b> dentro da própria tag HTML para aplicar estilo diretamente no elemento.
+  </p>
+
+  <p>
+    O seletor de TAG estiliza todos os elementos iguais, como todos os parágrafos.
+  </p>
+
+  <p class="classe" style="font-weight: bold;">
+    O seletor de CLASSE permite aplicar estilo a vários elementos usando o mesmo nome de classe.
+  </p>
+
+  <div>
+    <p style="border: 1px solid black;">
+      O seletor de DESCENDÊNCIA aplica estilo aos elementos que estão dentro de outros elementos.
+    </p>
+  </div>
+
+  <p>
+    O seletor UNIVERSAL aplica estilo a todos os elementos da página.
+  </p>
+
+</body>
+</html>
